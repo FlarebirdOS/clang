@@ -1,6 +1,6 @@
 pkgname=clang
-pkgver=21.1.0
-pkgrel=1
+pkgver=21.1.3
+pkgrel=2
 pkgdesc="C language family frontend for LLVM"
 arch=('x86_64')
 url="https://clang.llvm.org/"
@@ -25,11 +25,11 @@ source=(https://github.com/llvm/llvm-project/releases/download/llvmorg-${pkgver}
     https://github.com/llvm/llvm-project/releases/download/llvmorg-${pkgver}/third-party-${pkgver}.src.tar.xz
     0001-Revert-clang-driver-When-fveclib-ArmPL-flag-is-in-us.patch
     enable-fstack-protector-strong-by-default.patch)
-sha256sums=(4c8d148d4c5931c65116d1a5fdebd9d9579c3d135f36551b1cad53e220986cb2
-    d9a39be773f551e88b95180de5261e7020553557052f1d332ca99675acd7f42f
-    0582ee18cb6e93f4e370cb4aa1e79465ba1100408053e1ff8294cef7fb230bd8
-    528347c84c3571d9d387b825ef8b07c7ad93e9437243c32173838439c3b6028f
-    60b3d8c2d1d8d43a705f467299144d232b8061a10541eaa3b0d6eaa2049a462f
+sha256sums=(a70518c2d4c90b8b170732e1342a9854ec2babc310b41d5556a83f4b55a63d1d
+    e0d725dfd18390ca5db15ee85bc46fa43ff7df0590bab7a5946dc4345fe86681
+    a80f2dbfa24a0c4d81089e6245936dcd0c662c90f643d1706bb44e7bc8338ff1
+    4db6f028b6fe360f0aeae6e921b2bd2613400364985450a6d3e6749b74bf733a
+    2bae76a7c7db4096b921589ae94c030727ee0dcb600bfe40353878937af61aa0
     faabaedb22a8932036202d4f29c385b594c914dd15a2d750c739384aaedd3959
     ef319e65f927718e1d3b1a23c480d686b1d292e2a0bf27229540964f9734117a)
 
